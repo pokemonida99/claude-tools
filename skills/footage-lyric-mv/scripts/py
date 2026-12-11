@@ -1,0 +1,5 @@
+#!/bin/zsh
+# 有 librosa、PIL、numpy、zhconv 的 python（align.py、timing.py、spec.py、structure.py、glyphs.py、glyph_sheet.py、title_cut.py、封面排版用這個跑）。
+# 用法：$S/py $S/align.py
+# 用 uvx 開一個獨立環境，不依賴任何專案；第一次要下載一兩分鐘，之後有快取、一秒內啟動。
+exec uvx --python 3.11 --with librosa --with pillow --with numpy --with zhconv python "$@"
